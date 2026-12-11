@@ -15,3 +15,11 @@
   RewriteRule ^csaladi-hazak/?$                        /munkak.html#haz [R=301,L]
   RewriteRule ^tarsashazak/?$                          /munkak.html#tarsashaz [R=301,L]
 </IfModule>
+
+# A HTML-oldalakat a böngésző minden betöltéskor ellenőrizze a szerveren,
+# hogy a frissítések azonnal látszódjanak (a képek, CSS, betűk gyorsítótárazása marad).
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|xml)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
