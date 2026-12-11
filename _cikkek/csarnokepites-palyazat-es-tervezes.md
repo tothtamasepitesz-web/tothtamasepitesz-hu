@@ -87,7 +87,7 @@ Tekintsük át együtt az elképzelést! Segítünk felmérni, milyen tervezési
 ## Gyakori kérdések
 
 ### Budapesti csarnokra is igénybe vehetők ezek a programok?
-A két felhívás a nyilvános tájékoztatók szerint Budapesten kívül megvalósuló projektekre vonatkozik. Pest vármegyei helyszínnél a jogosultságot a hatályos felhívás alapján kell ellenőrizni.
+A két felhívás a nyilvános tájékoztatók szerint Budapesten kívül megvalósuló projektekre vonatkozik. Pest megyei helyszínnél a jogosultságot a hatályos felhívás alapján kell ellenőrizni.
 
 ### Csak építésre is lehet kérelmet benyújtani?
 A KKV Technológia Plusz beruházási hitelcéljánál az ingatlanépítés a projekt része lehet. A Nemzeti Bajnokok programnál az építés önállóan nem támogatható, új eszköz és digitális vagy megújuló energiás elem is szükséges mellé.
