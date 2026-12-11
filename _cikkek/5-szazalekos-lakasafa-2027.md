@@ -13,6 +13,8 @@ related: /mennyibe-keruel-az-epiteszeti-tervezes-2026-ban/, /tervdokumentaciok-t
 
 Az 5%-os **lakásáfa** 2027. január 1-jétől is vonatkozik az új lakóingatlanok meghatározott értékesítéseire. A kedvezmény kivezetését a 2026. november 30-án kihirdetett törvénymódosítás megszüntette, így a kedvezményes kulcs határidő nélkül marad. Nem érvényes viszont minden új házra, lakásra vagy építési számlára: számít az alapterület, az „új ingatlan” minősítés és az is, hogy pontosan milyen ügylet történik.
 
+Ha új lakást, házat vagy társasházat tervez, és már az elején tisztázná az alapterületi határokat, [kérjen ajánlatot a tervezésre](/ajanlatkeres/).
+
 ## Mely új lakásokra érvényes az 5%-os lakásáfa?
 
 A kedvezményes kulcs – a NAV korábbi tájékoztatójában is ismertetett, változatlan feltételekkel – az áfatörvény szerint **új ingatlannak minősülő** lakóingatlanok értékesítésére alkalmazható, alapterületi korláttal:
@@ -36,6 +38,8 @@ A gyakorlatban ez két dolgot jelent:
 
 Az alapterületi határok és az „új ingatlan” feltétel nem változtak.
 
+**Beruházóként építene?** Segítünk eligazodni abban, mit jelent a változás a tervezett társasház vagy lakóház lakásméreteire és ütemezésére. [Küldje el a projekt alapadatait az ajánlatkérő űrlapon](/ajanlatkeres/), és áttekintjük.
+
 ## Saját ház építésekor is 5% az áfa?
 
 Nem automatikusan. A kedvezmény az új lakóingatlan meghatározott feltételek szerinti **értékesítésére** vonatkozik. Ebből nem következik, hogy az építkezéshez kapcsolódó minden beszerzésre, szolgáltatásra vagy kivitelezői részszámlára 5%-os áfa kerül.
@@ -48,6 +52,8 @@ A 150 és a 300 m²-es határ a tervezőasztalon dől el. Egy nagyobb családi h
 
 Figyeljen arra, hogy a 300 m² két külön jogszabályban, két külön célra szerepel: az áfatörvényben a kedvezményes kulcs feltétele, az építésügyi eljárásban pedig az [egyszerű bejelentés határa](/egyszeru-bejelentes-vagy-epitesi-engedely/). A számítás módja nem feltétlenül azonos, ezért a két határt külön kell igazolni. Az alapterület-kimutatás a [tervdokumentáció része](/tervdokumentaciok-tartalmi-koevetelmenyei/); a [tervezési szolgáltatásaim](/szolgaltatasok.html) keretében ezt a programalkotástól kezdve követem.
 
+<p><a class="btn" href="/ajanlatkeres/">Ajánlatot kérek tervezésre</a></p>
+
 ## Mit ellenőrizzen új lakás vásárlása előtt?
 
 Célszerű írásban tisztázni az eladóval vagy a beruházóval:
@@ -58,6 +64,8 @@ Célszerű írásban tisztázni az eladóval vagy a beruházóval:
 4. Hogyan kezelik az előleg, a vételárrészletek és a végső teljesítés áfáját?
 
 Az adómértéket nem az határozza meg, hogy az ingatlan „új építésűként” szerepel a hirdetésben.
+
+Építkezés vagy beruházás előtt áll? Az [ajánlatkérő űrlapot](/ajanlatkeres/) néhány perc alatt kitöltheti, és személyre szabott tervezési ajánlatot küldünk.
 
 ## Gyakori kérdések
 
@@ -75,6 +83,8 @@ Nem feltétlenül. A kedvezmény az új lakóingatlan értékesítésére vonatk
 
 ### Számít-e a tervezési díj áfája?
 A tervezési szolgáltatás áfáját a kedvezményes lakásáfa szabálya nem érinti; a tervezési díjakról a [tervezés áráról szóló cikkben](/mennyibe-keruel-az-epiteszeti-tervezes-2026-ban/) írtam.
+
+<p><a class="btn" href="/ajanlatkeres/">Ajánlatot kérek tervezésre</a></p>
 
 ## Jogszabályi háttér
 
