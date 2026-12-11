@@ -408,6 +408,7 @@ def page(a, related):
 </footer>
 
 <script src="/js/site.js?v=10"></script>
+<script src="/js/analytics.js?v=1" defer></script>
 </body>
 </html>
 """

@@ -34,6 +34,9 @@
 <script>
   gtag('js', new Date());
   gtag('config', 'AW-18348430237', { allow_enhanced_conversions: true });
+  /* Google Analytics: csak hozzájárulás után */
+  window.ttStartGA = function () { if (window.ttGA) return; window.ttGA = true; gtag('config', 'G-DWF0TDQXNE'); };
+  if (window.ttConsent === 'granted') window.ttStartGA();
 </script>
 
 <link rel="preload" href="/fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -286,9 +289,9 @@ textarea.aj-in{min-height:96px;resize:vertical}
   <span><a href="tel:+36203182159">+36 20 318 2159</a> · <a href="mailto:info@tothtamasepitesz.hu">info@tothtamasepitesz.hu</a> · <a href="https://ajanlatkeres.tothtamasepitesz.hu/adatkezelesi-tajekoztato.html">Adatkezelés</a></span>
 </div></footer>
 
-<div class="aj-cookie" id="aj-cookie" role="dialog" aria-label="Sütik és hirdetésmérés">
-  <b>Sütik és hirdetésmérés</b>
-  Az oldal a Google Ads hirdetések eredményességét sütikkel méri, és az ajánlatkérés elküldésekor az e-mail-címet visszafejthetetlen (hashelt) formában továbbítja a Google-nek. Ehhez az Ön hozzájárulása szükséges; elutasítás esetén az oldal és az űrlap ugyanúgy működik. Részletek: <a href="https://ajanlatkeres.tothtamasepitesz.hu/adatkezelesi-tajekoztato.html" target="_blank" rel="noopener">Adatkezelési tájékoztató</a>.
+<div class="aj-cookie" id="aj-cookie" role="dialog" aria-label="Sütik, látogatottság- és hirdetésmérés">
+  <b>Sütik, látogatottság- és hirdetésmérés</b>
+  Az oldal a látogatottságot (Google Analytics) és a Google Ads hirdetések eredményességét sütikkel méri, és az ajánlatkérés elküldésekor az e-mail-címet visszafejthetetlen (hashelt) formában továbbítja a Google-nek. Ehhez az Ön hozzájárulása szükséges; elutasítás esetén az oldal és az űrlap ugyanúgy működik. Részletek: <a href="https://ajanlatkeres.tothtamasepitesz.hu/adatkezelesi-tajekoztato.html" target="_blank" rel="noopener">Adatkezelési tájékoztató</a>.
   <div><button type="button" id="aj-c-no">Elutasítom</button><button type="button" class="ok" id="aj-c-ok">Elfogadom</button></div>
 </div>
 
@@ -403,6 +406,7 @@ textarea.aj-in{min-height:96px;resize:vertical}
     try { localStorage.setItem("tt_consent", JSON.stringify({ s: s, t: Date.now() })); } catch (e) {}
     window.ttConsent = s;
     gtag("consent", "update", { ad_storage: s, ad_user_data: s, ad_personalization: s, analytics_storage: s });
+    if (s === "granted" && window.ttStartGA) window.ttStartGA();
     bar.classList.remove("on");
   }
   document.getElementById("aj-c-ok").addEventListener("click", function () { decide("granted"); });
