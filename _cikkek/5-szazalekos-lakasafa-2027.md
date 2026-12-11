@@ -22,6 +22,8 @@ Ha új lakást, házat vagy társasházat tervez, és már az elején tisztázn�
 <figcaption style="font-size:.9em;opacity:.7;margin-top:8px">Videó: az 5%-os lakásáfa 2027-ben, 30 másodpercben. Tájékoztató jellegű, nem minősül adótanácsadásnak.</figcaption>
 </figure>
 
+<p><a class="btn" href="/ajanlatkeres/">Ajánlatot kérek tervezésre</a></p>
+
 ## Mely új lakásokra érvényes az 5%-os lakásáfa?
 
 A kedvezményes kulcs – a NAV korábbi tájékoztatójában is ismertetett, változatlan feltételekkel – az áfatörvény szerint **új ingatlannak minősülő** lakóingatlanok értékesítésére alkalmazható, alapterületi korláttal:

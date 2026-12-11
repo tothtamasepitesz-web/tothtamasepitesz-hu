@@ -20,6 +20,8 @@ Egy **csarnoképítés** elindításához nem elég egy jó ötlet: össze kell 
 <figcaption style="font-size:.9em;opacity:.7;margin-top:8px">Videó: csarnoképítés pályázattal, 30 másodpercben. Tájékoztató jellegű; a támogatás elnyerése nem garantálható.</figcaption>
 </figure>
 
+<p><a class="btn" href="/ajanlatkeres/">Ajánlatot kérek tervezésre</a></p>
+
 ## Miben segítünk?
 
 Segítünk a **GINOP Plusz-1.4.3-24 KKV Technológia Plusz** és a **GINOP Plusz-1.4.5-25 Nemzeti Bajnokok** programokhoz kapcsolódó
@@ -79,6 +81,8 @@ Ezek alapján meg tudjuk mondani, milyen tervfázisokra, szakági tervezőkre é
 ## Keressen minket
 
 Tekintsük át együtt az elképzelést! Segítünk felmérni, milyen tervezési és pályázati előkészítésre lehet szükség a projekt megvalósításához. Az [ajánlatkérő űrlapon](/ajanlatkeres/) néhány perc alatt elküldheti a projekt alapadatait.
+
+<p><a class="btn" href="/ajanlatkeres/">Ajánlatot kérek tervezésre</a></p>
 
 ## Gyakori kérdések
 
