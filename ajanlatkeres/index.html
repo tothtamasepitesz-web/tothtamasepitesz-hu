@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ajánlatkérés építészeti tervezésre | Tóth Tamás építész</title>
-<meta name="description" content="Kérjen ajánlatot családi ház, társasház vagy csarnok tervezésére. Három rövid lépés, kötelezettség nélkül — minden megkeresésre személyesen válaszolok.">
+<meta name="description" content="Kérjen ajánlatot családi ház, társasház vagy csarnok tervezésére. Néhány rövid lépés, kötelezettség nélkül — minden megkeresésre személyesen válaszolok.">
 <link rel="canonical" href="https://tothtamasepitesz.hu/ajanlatkeres/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="hu_HU">
 <meta property="og:title" content="Ajánlatkérés építészeti tervezésre | Tóth Tamás építész">
-<meta property="og:description" content="Három rövid lépés, kötelezettség nélkül. Minden megkeresésre személyesen válaszolok.">
+<meta property="og:description" content="Néhány rövid lépés, kötelezettség nélkül. Minden megkeresésre személyesen válaszolok.">
 <meta property="og:url" content="https://tothtamasepitesz.hu/ajanlatkeres/">
 <meta property="og:image" content="https://tothtamasepitesz.hu/images/services/epiteszeti-tervezes.webp">
 
@@ -150,7 +150,7 @@ textarea.aj-in{min-height:96px;resize:vertical}
   <div>
     <p class="upper">Ajánlatkérés · építészeti tervezés</p>
     <h1>Házat, társasházat vagy csarnokot tervez? Kérjen személyre szabott ajánlatot.</h1>
-    <p class="lead">Három rövid lépésben elmondja, mit szeretne építeni. A válaszból kiderül, hogyan indulna a tervezés, és mire számíthat időben és díjban.</p>
+    <p class="lead">Néhány rövid lépésben elmondja, mit szeretne építeni. A válaszból kiderül, hogyan indulna a tervezés, és mire számíthat időben és díjban.</p>
     <ul class="aj-points">
       <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Minden megkeresésre személyesen válaszolok.</span></li>
       <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Az elküldés nem jár kötelezettséggel.</span></li>
@@ -169,8 +169,8 @@ textarea.aj-in{min-height:96px;resize:vertical}
     <form id="aj-form" novalidate>
       <div id="aj-formbody">
         <h2>Meséljen a projektjéről</h2>
-        <div class="aj-prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
-        <p class="aj-stepno" id="aj-stepno">1. lépés a 3-ból · kb. 1 perc az egész</p>
+        <div class="aj-prog" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        <p class="aj-stepno" id="aj-stepno">1. lépés a 4-ből · kb. 2 perc az egész</p>
         <div class="aj-hp" aria-hidden="true"><label>Weboldal <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 
         <fieldset class="aj-step on" data-step="1">
@@ -195,28 +195,31 @@ textarea.aj-in{min-height:96px;resize:vertical}
         <fieldset class="aj-step" data-step="2">
           <label class="aj-q" for="f-hely">Hol épülne?</label>
           <input class="aj-in" id="f-hely" name="helyszin" type="text" placeholder="pl. Dunakeszi vagy Budapest XI. kerület" autocomplete="address-level2">
-          <span class="aj-q" id="q-meret">Mekkora épületre gondol?</span>
-          <div class="aj-chips" role="radiogroup" aria-labelledby="q-meret">
-            <label><input type="radio" name="alapterulet" value="100 m² alatt"><span>100 m² alatt</span></label>
-            <label><input type="radio" name="alapterulet" value="100–150 m²"><span>100–150 m²</span></label>
-            <label><input type="radio" name="alapterulet" value="150–250 m²"><span>150–250 m²</span></label>
-            <label><input type="radio" name="alapterulet" value="250–500 m²"><span>250–500 m²</span></label>
-            <label><input type="radio" name="alapterulet" value="500 m² felett"><span>500 m² felett</span></label>
-            <label><input type="radio" name="alapterulet" value="Még nem tudom"><span>Még nem tudom</span></label>
-          </div>
-          <span class="aj-q" id="q-keret">Kivitelezési költségkeret <small>nem kötelező</small></span>
+          <label class="aj-q" for="f-m2">Az épület becsült alapterülete (m²)</label>
+          <input class="aj-in" id="f-m2" name="alapterulet" type="text" inputmode="numeric" placeholder="pl. 150 — elég egy hozzávetőleges szám">
+          <label class="aj-q" for="f-leiras">Milyen épületet tervez?</label>
+          <textarea class="aj-in" id="f-leiras" name="leiras" placeholder="Néhány mondat elég: stílus, szobaszám, van-e már elképzelés a telekről."></textarea>
+        </fieldset>
+
+        <fieldset class="aj-step" data-step="3">
+          <span class="aj-q" id="q-keret">Kivitelezés költségkerete <small>nem kötelező</small></span>
           <div class="aj-chips" role="radiogroup" aria-labelledby="q-keret">
             <label><input type="radio" name="kivitelezesi_keret" value="50–80 millió Ft"><span>50–80 M Ft</span></label>
             <label><input type="radio" name="kivitelezesi_keret" value="80–120 millió Ft"><span>80–120 M Ft</span></label>
             <label><input type="radio" name="kivitelezesi_keret" value="120–180 millió Ft"><span>120–180 M Ft</span></label>
             <label><input type="radio" name="kivitelezesi_keret" value="180 millió Ft felett"><span>180 M Ft felett</span></label>
-            <label><input type="radio" name="kivitelezesi_keret" value="Még nem szeretném meghatározni"><span>Még nem tudom</span></label>
+            <label><input type="radio" name="kivitelezesi_keret" value="Még nem szeretném meghatározni"><span>Még nem szeretném meghatározni</span></label>
           </div>
-          <label class="aj-q" for="f-leiras">Néhány mondat az elképzelésről <small>nem kötelező</small></label>
-          <textarea class="aj-in" id="f-leiras" name="leiras" placeholder="Stílus, szobaszám, különleges igény — ami eszébe jut."></textarea>
+          <span class="aj-q" id="q-tkeret">Tervezés költségkerete <small>nem kötelező</small></span>
+          <div class="aj-chips" role="radiogroup" aria-labelledby="q-tkeret">
+            <label><input type="radio" name="tervezesi_keret" value="még nincs"><span>Még nincs meghatározva</span></label>
+            <label><input type="radio" name="tervezesi_keret" value="van irányszám"><span>Van irányszám</span></label>
+            <label><input type="radio" name="tervezesi_keret" value="Konkrét keret van"><span>Konkrét keret adott</span></label>
+          </div>
+          <p class="aj-note">Az információ kizárólag az előzetes egyeztetést segíti.</p>
         </fieldset>
 
-        <fieldset class="aj-step" data-step="3">
+        <fieldset class="aj-step" data-step="4">
           <label class="aj-q" for="f-nev">Név</label>
           <input class="aj-in" id="f-nev" name="nev" type="text" placeholder="Teljes név" autocomplete="name">
           <label class="aj-q" for="f-email">E-mail-cím</label>
@@ -300,7 +303,7 @@ textarea.aj-in{min-height:96px;resize:vertical}
       next = document.getElementById("aj-next"), back = document.getElementById("aj-back"),
       steps = [].slice.call(form.querySelectorAll(".aj-step")), bars = form.querySelectorAll(".aj-prog i"),
       stepno = document.getElementById("aj-stepno"), cur = 0, sending = false;
-  var labels = ["1. lépés a 3-ból · kb. 1 perc az egész", "2. lépés a 3-ból · az épület", "3. lépés a 3-ból · hová válaszoljak?"];
+  var labels = ["1. lépés a 4-ből · kb. 2 perc az egész", "2. lépés a 4-ből · az épület", "3. lépés a 4-ből · költségkeret", "4. lépés a 4-ből · hová válaszoljak?"];
 
   function val(name) {
     var el = form.elements[name];
@@ -325,7 +328,10 @@ textarea.aj-in{min-height:96px;resize:vertical}
       if (!val("projekt_allapot")) return "Kérem, jelölje meg, hol tart most a projekt.";
     } else if (i === 1) {
       if (val("helyszin").length < 2) return "Kérem, adja meg a települést vagy kerületet.";
-      if (!val("alapterulet")) return "Kérem, válasszon méretet — a „Még nem tudom” is jó válasz.";
+      if (!val("alapterulet")) return "Kérem, adjon meg egy hozzávetőleges alapterületet.";
+      if (val("leiras").length < 5) return "Kérem, írjon néhány szót a tervezett épületről.";
+    } else if (i === 2) {
+      return "";
     } else {
       if (val("nev").length < 3) return "Kérem, adja meg a nevét.";
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val("email"))) return "Kérem, adjon meg érvényes e-mail-címet.";
@@ -352,8 +358,8 @@ textarea.aj-in{min-height:96px;resize:vertical}
     fd.append("projekt_tipus", val("projekt_tipus"));
     fd.append("projekt_allapot", val("projekt_allapot"));
     fd.append("kivitelezesi_keret", val("kivitelezesi_keret"));
-    fd.append("tervezesi_keret", "");
-    fd.append("leiras", val("leiras") || "(nem adott meg leírást)");
+    fd.append("tervezesi_keret", val("tervezesi_keret"));
+    fd.append("leiras", val("leiras"));
     fd.append("alapterulet", val("alapterulet"));
     fd.append("helyszin", val("helyszin"));
     fd.append("nev", val("nev"));
