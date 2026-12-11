@@ -1,21 +1,21 @@
 ---
-title: 5%-os lakásáfa 2027-ben: marad-e, és mikor alkalmazható?
-seo_title: 5%-os lakásáfa 2027-ben: marad-e, mikor alkalmazható?
-description: Az 5%-os lakásáfa a hatályos törvény szerint 2026 végén kifutna, a kormány javaslata határozatlan időre megtartaná. Mutatom, mely új lakásokra érvényes.
+title: 2027-ben is marad az 5%-os lakásáfa – mutatom, mikor alkalmazható
+seo_title: 2027-ben is marad az 5%-os lakásáfa – mikor alkalmazható?
+description: 2027-ben is marad az 5%-os lakásáfa, határidő nélkül. Mutatom, mely új lakásokra és házakra érvényes, és miért nem jár minden építkezésre.
 date: 2026-12-11
 category: Jogszabályok
 keyword: lakásáfa
 image: /images/projects/tarsashaz-godollo.webp
 image_alt: Társasház látványterve Gödöllőn – új építésű lakások, amelyek értékesítésénél felmerül az 5%-os lakásáfa
-excerpt: Kifut-e 2026 végén a kedvezményes kulcs, mely új lakásokra és házakra érvényes, és miért nem jár automatikusan a saját építkezésre.
+excerpt: A kedvezményes kulcs kivezetése nem lép hatályba. Mely új lakásokra és házakra érvényes, és miért nem jár automatikusan a saját építkezésre.
 related: /mennyibe-keruel-az-epiteszeti-tervezes-2026-ban/, /tervdokumentaciok-tartalmi-koevetelmenyei/
 ---
 
-Az új lakások kedvezményes, 5%-os **lakásáfa**-kulcsa a most hatályos törvény szerint 2026. december 31-ig alkalmazható. A kormány 2026 októberében bejelentette, majd törvényjavaslatban is benyújtotta, hogy a kedvezményt határidő nélkül fenntartaná. Az alábbiakban azt foglalom össze, mi a biztos, mi függ még a jogalkotástól, és mely ingatlanokra vonatkozik egyáltalán a kedvezmény.
+Az 5%-os **lakásáfa** 2027. január 1-jétől is vonatkozik az új lakóingatlanok meghatározott értékesítéseire. A kedvezmény kivezetését a 2026. november 30-án kihirdetett törvénymódosítás megszüntette, így a kedvezményes kulcs határidő nélkül marad. Nem érvényes viszont minden új házra, lakásra vagy építési számlára: számít az alapterület, az „új ingatlan” minősítés és az is, hogy pontosan milyen ügylet történik.
 
 ## Mely új lakásokra érvényes az 5%-os lakásáfa?
 
-A NAV tájékoztatója szerint a kedvezményes kulcs az áfatörvény szerint **új ingatlannak minősülő** lakóingatlanok értékesítésére alkalmazható, alapterületi korláttal:
+A kedvezményes kulcs – a NAV korábbi tájékoztatójában is ismertetett, változatlan feltételekkel – az áfatörvény szerint **új ingatlannak minősülő** lakóingatlanok értékesítésére alkalmazható, alapterületi korláttal:
 
 - többlakásos lakóingatlanban kialakított vagy kialakítandó **lakás**, ha a hasznos alapterülete legfeljebb **150 m²**;
 - **egylakásos lakóingatlan**, ha az összes hasznos alapterülete legfeljebb **300 m²**;
@@ -23,15 +23,18 @@ A NAV tájékoztatója szerint a kedvezményes kulcs az áfatörvény szerint **
 
 Az alapterületi határ betartása önmagában nem elég: az ingatlannak az áfatörvény értelmében újnak is kell lennie.
 
-## Mi a helyzet 2027. január 1-jétől?
+## Mi változik 2027-ben?
 
-Itt két állapotot kell megkülönböztetni.
+A 2024-ben elfogadott szabály szerint az 5%-os kulcs 2026. december 31-ig élt volna, és 2027. január 1-jétől kivezették volna. Átmeneti rendelkezés csak azoknak a projekteknek biztosította volna a kedvezményt 2030 végéig, amelyeknél az építési engedély 2026 végéig véglegessé vált, vagy az egyszerű bejelentés addig megtörtént.
 
-**A hatályos szabály.** A 2024-ben elfogadott módosítás szerint az 5%-os kulcs 2026. december 31-ig él, 2027. január 1-jétől kivezetik. Átmeneti szabály biztosítja, hogy a kedvezmény 2030. december 31-ig megmaradjon azoknál a projekteknél, amelyeknél az építési engedély 2026 végéig véglegessé vált, vagy az egyszerű bejelentés addig megtörtént.
+Ez a kivezetés nem lép hatályba. Az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló **2026. évi LXXX. törvény 122. §-a** kimondja, hogy a 2024. évi LV. törvény erről szóló rendelkezései (53. §, valamint 57. § 1. és 8. pont) nem lépnek hatályba. A törvény a Magyar Közlöny 2026. évi 183. számában jelent meg, a 122. § a kihirdetést követő napon lépett hatályba.
 
-**A benyújtott javaslat.** A pénzügyminiszter 2026. október 20-án jelentette be, hogy a kormány határozatlan időre fenntartaná a kedvezményt, az erről szóló rendelkezés pedig az október 27-én benyújtott őszi adócsomag része. A javaslat a beszámolók szerint a feltételeken – így a 150 és a 300 m²-es határon – nem változtat, csak a véghatáridőt törli el.
+A gyakorlatban ez két dolgot jelent:
 
-A cikk írásakor, 2026. december 11-én a módosítás kihirdetését nem tudtam megerősíteni. Amíg a törvény meg nem jelenik a Magyar Közlönyben, szerződéskötésnél a hatályos szabályból érdemes kiindulni, és az áfa mértékét a szerződésben külön rendezni.
+- a kedvezményes kulcsnak **nincs véghatárideje**, a fenti feltételeknek megfelelő új lakások értékesítésére 2027-ben és azután is alkalmazható;
+- a korábbi tájékoztatásokban szereplő 2026. december 31-i engedélyezési vagy bejelentési határidő **már nem feltétele** annak, hogy egy ügylet 2027-ben 5%-os legyen.
+
+Az alapterületi határok és az „új ingatlan” feltétel nem változtak.
 
 ## Saját ház építésekor is 5% az áfa?
 
@@ -53,14 +56,16 @@ Célszerű írásban tisztázni az eladóval vagy a beruházóval:
 2. Mekkora a lakás hasznos alapterülete?
 3. A szerződés szerinti értékesítésre valóban alkalmazható-e az 5%-os adómérték?
 4. Hogyan kezelik az előleg, a vételárrészletek és a végső teljesítés áfáját?
-5. Ki viseli a különbözetet, ha a teljesítéskor más adómérték érvényes?
 
 Az adómértéket nem az határozza meg, hogy az ingatlan „új építésűként” szerepel a hirdetésben.
 
 ## Gyakori kérdések
 
 ### Marad 2027-ben az 5%-os lakásáfa?
-A hatályos törvény szerint 2026 végén kifutna, átmeneti szabállyal 2030-ig. A kormány benyújtott javaslata határidő nélkül fenntartaná; a cikk írásakor a kihirdetését nem tudtam megerősíteni, ezért a végleges választ a Magyar Közlönyben megjelent szöveg adja meg.
+Igen. A 2026. évi LXXX. törvény 122. §-a szerint a kedvezmény 2027-es kivezetéséről szóló korábbi rendelkezések nem lépnek hatályba, így az 5%-os kulcs véghatáridő nélkül alkalmazható a feltételeknek megfelelő új lakóingatlanok értékesítésére.
+
+### Kell-e 2026 végéig építési engedély vagy bejelentés az 5%-os áfához?
+Nem. Ez a határidő a kivezetés átmeneti szabályához tartozott; mivel a kivezetés nem lép hatályba, a 2026. december 31-i dátumnak az áfa szempontjából nincs jelentősége.
 
 ### Mekkora lakásra jár a kedvezményes áfa?
 Többlakásos épületben legfeljebb 150 m² hasznos alapterületű új lakásra, egylakásos lakóingatlannál legfeljebb 300 m² összes hasznos alapterületig, ha az ingatlan az áfatörvény szerint újnak minősül.
@@ -73,4 +78,4 @@ A tervezési szolgáltatás áfáját a kedvezményes lakásáfa szabálya nem �
 
 ## Jogszabályi háttér
 
-Az általános forgalmi adóról szóló 2007. évi CXXVII. törvény 86. § (1) bekezdés j) pontja és 3. számú melléklete, az egyes adótörvények módosításáról szóló 2024. évi LV. törvény, valamint a NAV „Újabb két évig marad az újépítésű lakások 5 százalékos áfája” című tájékoztatója. Az összefoglaló tájékoztató jellegű, nem adótanácsadás; egy konkrét ügylet áfáját az iratok és a szerződés alapján lehet megállapítani.
+Az általános forgalmi adóról szóló 2007. évi CXXVII. törvény 86. § (1) bekezdés j) pontja és 3. számú melléklete; az egyes adótörvények módosításáról szóló 2024. évi LV. törvény 53. és 57. §-a; az egyes adózási tárgyú és más kapcsolódó törvények módosításáról szóló 2026. évi LXXX. törvény 122. és 128. §-a (Magyar Közlöny 2026. évi 183. szám, 2026. november 30.). Az összefoglaló tájékoztató jellegű, nem adótanácsadás; egy konkrét ügylet áfáját az iratok és a szerződés alapján lehet megállapítani.
