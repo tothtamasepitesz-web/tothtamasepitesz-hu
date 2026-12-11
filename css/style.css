@@ -30,7 +30,7 @@ body{
   font-size:17px;
   -webkit-font-smoothing:antialiased;
 }
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
 /* Címsorok az OLVASSEL.md szerint: Paralucent Medium (h2, h3) */

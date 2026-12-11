@@ -327,12 +327,12 @@ def page(a, related):
 <link rel="preload" href="/fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Paralucent-Light.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css">
-<link rel="stylesheet" href="/css/style.css?v=11">
+<link rel="stylesheet" href="/css/style.css?v=12">
 </head>
 <body>
 <header>
   <div class="nav">
-    <a class="brand" href="/index.html"><img src="/images/logo.png" alt="Tóth Tamás építész"></a>
+    <a class="brand" href="/"><img src="/images/logo.png" alt="Tóth Tamás építész"></a>
     <nav id="mainnav">
       <a href="/rolam.html">Rólam</a>
       <a href="/szolgaltatasok.html">Szolgáltatások</a>
@@ -340,7 +340,7 @@ def page(a, related):
       <a href="/blog.html" class="active">Blog</a>
       <a href="/gyik.html">GYIK</a>
     </nav>
-    <a class="btn" href="https://ajanlatkeres.tothtamasepitesz.hu/">Konzultáció kérése {ARR}</a>
+    <a class="btn" href="/ajanlatkeres/">Konzultáció kérése {ARR}</a>
     <button class="menu-btn" aria-label="Menü">Menü</button>
   </div>
 </header>
@@ -362,7 +362,7 @@ def page(a, related):
 {faq_html}
 {tail}
 <p>Ha a saját telkére vagy projektjére szabott választ szeretne, kérjen ajánlatot:<br>
-<a class="tlink" style="margin-top:10px" href="https://ajanlatkeres.tothtamasepitesz.hu/">Ajánlatot kérek tervezésre {ARR}</a></p>
+<a class="tlink" style="margin-top:10px" href="/ajanlatkeres/">Ajánlatot kérek tervezésre {ARR}</a></p>
 {rel}
   </div>
   <p style="margin-top:44px"><a class="tlink" href="/blog.html">Vissza a bloghoz {ARR}</a></p>
@@ -372,7 +372,7 @@ def page(a, related):
 <section class="wrap reveal" style="padding:0">
   <div class="cta-band">
     <div><h2>Kérdése van a saját projektjéhez?</h2><p>A cikkek általánosan segítenek — a konkrét telkére szabott választ konzultáción kapja meg.</p></div>
-    <a class="btn" href="https://ajanlatkeres.tothtamasepitesz.hu/">Konzultáció kérése {ARR}</a>
+    <a class="btn" href="/ajanlatkeres/">Konzultáció kérése {ARR}</a>
   </div>
 </section>
 
