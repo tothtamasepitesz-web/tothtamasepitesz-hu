@@ -1,7 +1,7 @@
 ---
 title: Csarnoképítést tervez? Segítünk a pályázatban és a tervekben is
 seo_title: Csarnoképítés pályázattal: segítünk a tervekben is
-description: Csarnoképítés GINOP Plusz forrásból? Tervezőirodánk összehangolja a pályázati előkészítést és az építési terveket új csarnoknál és bővítésnél is.
+description: Csarnoképítés GINOP Plusz forrásból? Pályázatíró partnerirodánkkal összehangoljuk a pályázati anyagot és az építési terveket, új csarnoknál is.
 date: 2026-12-11
 category: Ipari épületek
 keyword: csarnoképítés
@@ -11,17 +11,17 @@ excerpt: GINOP Plusz hitelprogramok csarnokberuházáshoz – projekt-előkész�
 related: /engedelyezesi-terv-vs-kiviteli-terv-arkueloenbsegek/, /tervdokumentaciok-tartalmi-koevetelmenyei/
 ---
 
-Egy **csarnoképítés** elindításához nem elég egy jó ötlet: össze kell hangolni a finanszírozást, a pályázati dokumentációt és az építési terveket. Tervezőirodánk mindebben támogatást nyújt – legyen szó új csarnok építéséről, meglévő épület bővítéséről vagy korszerűsítéséről.
+Egy **csarnoképítés** elindításához nem elég egy jó ötlet: össze kell hangolni a finanszírozást, a pályázati dokumentációt és az építési terveket. Tervezőirodánk mindebben támogatást nyújt: az építési terveket mi készítjük, a pályázati anyagot pedig az irodánkkal együttműködő pályázatíró és koordináló iroda. Így dolgozunk, legyen szó új csarnok építéséről, meglévő épület bővítéséről vagy korszerűsítéséről.
 
 ## Miben segítünk?
 
 Segítünk a **GINOP Plusz-1.4.3-24 KKV Technológia Plusz** és a **GINOP Plusz-1.4.5-25 Nemzeti Bajnokok** programokhoz kapcsolódó
 
 - projekt-előkészítésben,
-- a pályázati anyag összeállításában,
-- valamint a beruházáshoz szükséges építési tervek elkészítésében.
+- a pályázati anyag összeállításában – ezt az irodánkkal kapcsolatban álló pályázatíró és koordináló iroda végzi,
+- valamint a beruházáshoz szükséges építési tervek elkészítésében – ez a mi feladatunk.
 
-A tervezési és a pályázati feladatokat összehangolva végezzük, így a beruházás műszaki tartalma és a benyújtandó dokumentáció egymásra épülhet.
+A két iroda összehangoltan dolgozik, Önnek egy kapcsolattartóval kell egyeztetnie, így a beruházás műszaki tartalma és a benyújtandó dokumentáció egymásra épülhet.
 
 ## Miért érdemes a csarnoképítés terveit és a pályázatot együtt kezelni?
 
@@ -52,7 +52,7 @@ Mindkét felhívás többször módosult, ezért konkrét projektnél mindig a h
 
 1. **Áttekintjük az elképzelést.** Telek vagy meglévő épület, technológia, méret, ütemezés – ebből kiderül, milyen tervezési és pályázati előkészítésre van szükség.
 2. **Koncepcióterv és költségbecslés.** Ez adja a kérelem műszaki alapját, és megmutatja, belefér-e a beruházás a program kereteibe.
-3. **Pályázati anyag és tervek párhuzamosan.** A benyújtandó dokumentáció és az engedélyezési terv ugyanarra a műszaki tartalomra épül.
+3. **Pályázati anyag és tervek párhuzamosan.** A pályázati anyagot partnerirodánk állítja össze, a terveket mi; a benyújtandó dokumentáció és az engedélyezési terv ugyanarra a műszaki tartalomra épül.
 4. **Kiviteli terv és megvalósítás.** A megvalósítási határidőhöz igazított ütemezéssel; a [tervdokumentációk tartalmi követelményeit](/tervdokumentaciok-tartalmi-koevetelmenyei/) külön összefoglaltuk.
 
 Megvalósult csarnokainkat az [ipari csarnok tervezés](/ipari-csarnok-tervezes/) oldalon és a [referenciák](/munkak.html#ipari) között találja.
