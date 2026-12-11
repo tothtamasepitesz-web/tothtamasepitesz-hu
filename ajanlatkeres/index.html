@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajánlatkérés építészeti tervezésre | Tóth Tamás építész</title>
+<meta name="description" content="Kérjen ajánlatot családi ház, társasház vagy csarnok tervezésére. Három rövid lépés, kötelezettség nélkül — minden megkeresésre személyesen válaszolok.">
+<link rel="canonical" href="https://tothtamasepitesz.hu/ajanlatkeres/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="Ajánlatkérés építészeti tervezésre | Tóth Tamás építész">
+<meta property="og:description" content="Három rövid lépés, kötelezettség nélkül. Minden megkeresésre személyesen válaszolok.">
+<meta property="og:url" content="https://tothtamasepitesz.hu/ajanlatkeres/">
+<meta property="og:image" content="https://tothtamasepitesz.hu/images/services/epiteszeti-tervezes.webp">
+
+<!-- Hozzájárulás-kezelés (Consent Mode v2) — ugyanaz a kulcs és logika, mint a korábbi ajánlatkérő oldalon -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  (function () {
+    var s = "denied";
+    try {
+      var v = JSON.parse(localStorage.getItem("tt_consent") || "null");
+      if (v && v.s === "granted" && Date.now() - v.t < 31536000000) s = "granted";
+    } catch (e) {}
+    window.ttConsent = s;
+    gtag("consent", "default", { ad_storage: s, ad_user_data: s, ad_personalization: s, analytics_storage: s, wait_for_update: 500 });
+    gtag("set", "ads_data_redaction", true);
+    gtag("set", "url_passthrough", true);
+  })();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18348430237"></script>
+<script>
+  gtag('js', new Date());
+  gtag('config', 'AW-18348430237', { allow_enhanced_conversions: true });
+</script>
+
+<link rel="preload" href="/fonts/Satoshi-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/Paralucent-Light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/css/style.css?v=11">
+<style>
+/* ── Ajánlatkérő oldal ── */
+.aj-top{display:flex;align-items:center;justify-content:space-between;max-width:var(--maxw);margin:0 auto;padding:18px 24px}
+.aj-top img{height:44px;width:auto}
+.aj-top a.tel{font-weight:500;text-decoration:none;color:var(--black-2);white-space:nowrap}
+.aj-top a.tel span{color:var(--helper);font-size:.85rem;margin-right:8px}
+.aj-hero{max-width:var(--maxw);margin:0 auto;padding:18px 24px 64px;display:grid;grid-template-columns:1fr minmax(0,520px);gap:56px;align-items:start}
+.aj-hero h1{font-family:'Paralucent','Satoshi',sans-serif;font-weight:300;font-size:clamp(30px,4.2vw,44px);line-height:1.18;color:var(--black-1);margin-top:14px}
+.aj-hero .lead{font-size:1.12rem;color:var(--text-mute);margin-top:18px;max-width:46ch}
+.aj-points{list-style:none;margin-top:26px;display:grid;gap:12px}
+.aj-points li{display:flex;gap:12px;align-items:flex-start;color:var(--black-2)}
+.aj-points svg{flex:none;margin-top:3px;color:var(--btn)}
+.aj-stats{display:grid;grid-template-columns:repeat(3,auto);gap:28px;margin-top:34px;justify-content:start}
+.aj-stats b{display:block;font-family:'Paralucent',sans-serif;font-weight:500;font-size:1.7rem;color:var(--black-1)}
+.aj-stats span{font-size:.85rem;color:var(--helper)}
+.aj-photo{margin-top:34px;border-radius:10px;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+
+/* űrlap */
+.aj-card{background:var(--white);border-radius:14px;padding:30px 28px 26px;box-shadow:0 18px 48px rgba(14,16,17,.10);position:sticky;top:18px}
+.aj-card h2{font-size:1.45rem}
+.aj-prog{display:flex;gap:6px;margin:16px 0 6px}
+.aj-prog i{flex:1;height:4px;border-radius:2px;background:var(--line);transition:background .25s}
+.aj-prog i.on{background:var(--btn)}
+.aj-stepno{font-size:.82rem;color:var(--helper);margin-bottom:18px}
+.aj-step{display:none;border:0}
+.aj-step.on{display:block}
+.aj-q{font-weight:500;margin:18px 0 10px;display:block}
+.aj-q small{font-weight:400;color:var(--helper);margin-left:6px}
+.aj-chips{display:flex;flex-wrap:wrap;gap:8px}
+.aj-chips label{position:relative;cursor:pointer;margin:0;padding:0;display:block;color:var(--black-2);line-height:1.3}
+.aj-chips input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.aj-chips span{display:flex;align-items:center;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:.95rem;transition:.15s;min-height:46px}
+.aj-chips input:checked+span{background:var(--btn);border-color:var(--btn);color:#fff}
+.aj-chips input:focus-visible+span{box-shadow:0 0 0 3px var(--btn-ring)}
+.aj-in{width:100%;font:inherit;font-size:16px;padding:14px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--black-2)}
+.aj-in:focus{outline:0;border-color:var(--btn);box-shadow:0 0 0 3px var(--btn-ring)}
+textarea.aj-in{min-height:96px;resize:vertical}
+.aj-err{color:#b3261e;font-size:.88rem;margin-top:10px;min-height:1.2em}
+.aj-nav{display:flex;gap:12px;margin-top:20px;align-items:center}
+.aj-nav .btn{flex:1}
+.aj-back{background:none;border:0;font:inherit;color:var(--text-mute);cursor:pointer;padding:14px 6px;text-decoration:underline}
+.aj-trust{font-size:.82rem;color:var(--helper);text-align:center;margin-top:12px}
+.aj-note{font-size:.82rem;color:var(--helper);margin-top:14px;line-height:1.45}
+.aj-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.aj-done{text-align:center;padding:26px 0 10px}
+.aj-done svg{color:var(--btn)}
+.aj-done h2{margin:14px 0 10px}
+.aj-done p{color:var(--text-mute)}
+
+/* szekciók */
+.aj-sec{max-width:var(--maxw);margin:0 auto;padding:56px 24px}
+.aj-sec h2{font-size:clamp(1.5rem,3vw,2rem)}
+.aj-sec .sub{color:var(--text-mute);margin-top:10px;max-width:60ch}
+.aj-steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.aj-steps3 div{background:var(--panel);border-radius:10px;padding:26px}
+.aj-steps3 b{font-family:'Paralucent',sans-serif;font-weight:500;color:var(--btn);font-size:1.3rem}
+.aj-steps3 h3{font-size:1.08rem;margin:8px 0}
+.aj-steps3 p{color:var(--text-mute);font-size:.95rem}
+.aj-refs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.aj-refs a{text-decoration:none;display:block}
+.aj-refs img{border-radius:8px;aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+.aj-refs span{display:block;font-size:.88rem;color:var(--text-mute);margin-top:8px}
+.aj-vids{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.aj-vid{position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#0e1011;max-height:620px}
+.aj-vid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.aj-vid button{position:absolute;inset:0;width:100%;border:0;background:none;color:#fff;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:20px;text-align:center}
+.aj-vid .play{width:68px;height:68px;border-radius:50%;background:rgba(255,255,255,.94);display:grid;place-items:center;color:var(--btn)}
+.aj-vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.aj-vnote{font-size:.82rem;color:var(--helper);margin-top:14px}
+.aj-foot{border-top:1px solid var(--line);margin-top:20px}
+.aj-foot div{max-width:var(--maxw);margin:0 auto;padding:22px 24px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:.85rem;color:var(--helper)}
+
+/* süti-sáv */
+.aj-cookie{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;margin:0 auto;background:#fff;border-radius:12px;box-shadow:0 12px 40px rgba(14,16,17,.22);padding:18px 20px;z-index:50;font-size:.86rem;display:none}
+.aj-cookie.on{display:block}
+.aj-cookie b{display:block;margin-bottom:6px}
+.aj-cookie div{display:flex;gap:10px;justify-content:flex-end;margin-top:12px}
+.aj-cookie button{font:inherit;font-size:.9rem;padding:9px 16px;border-radius:8px;cursor:pointer;border:1px solid var(--btn);background:#fff;color:var(--btn)}
+.aj-cookie button.ok{background:var(--btn);color:#fff}
+
+@media(max-width:960px){
+  .aj-hero{grid-template-columns:1fr;gap:28px;padding-bottom:40px}
+  .aj-card{position:static;padding:24px 18px 20px}
+  .aj-photo,.aj-stats,.aj-points{display:none}
+  .aj-hero h1{font-size:27px;margin-top:10px}
+  .aj-hero .lead{font-size:1rem;margin-top:12px}
+  .aj-top{padding:12px 24px}
+  .aj-top img{height:38px}
+  .aj-cookie{font-size:.78rem;padding:14px 16px;left:10px;right:10px;bottom:10px}
+  .aj-hero{padding-top:6px}
+  .aj-steps3,.aj-vids{grid-template-columns:1fr}
+  .aj-refs{grid-template-columns:1fr 1fr}
+  .aj-vid{max-width:340px;margin:0 auto;width:100%}
+  .aj-top a.tel span{display:none}
+  .aj-sec{padding:40px 24px}
+}
+</style>
+</head>
+<body>
+
+<div class="aj-top">
+  <a href="/"><img src="/images/logo.png" alt="Tóth Tamás építész"></a>
+  <a class="tel" href="tel:+36203182159"><span>Inkább telefonálna?</span>+36 20 318 2159</a>
+</div>
+
+<main>
+<section class="aj-hero">
+  <div>
+    <p class="upper">Ajánlatkérés · építészeti tervezés</p>
+    <h1>Házat, társasházat vagy csarnokot tervez? Kérjen személyre szabott ajánlatot.</h1>
+    <p class="lead">Három rövid lépésben elmondja, mit szeretne építeni. A válaszból kiderül, hogyan indulna a tervezés, és mire számíthat időben és díjban.</p>
+    <ul class="aj-points">
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Minden megkeresésre személyesen válaszolok.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Az elküldés nem jár kötelezettséggel.</span></li>
+      <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7"/></svg><span>Tervezés és kivitelezés-menedzsment egy kézben — Budapesten és Pest vármegyében.</span></li>
+    </ul>
+    <div class="aj-stats">
+      <div><b>20+</b><span>év tapasztalat</span></div>
+      <div><b>100+</b><span>felépített ingatlan</span></div>
+      <div><b>25 000 m²+</b><span>befejezett építkezés</span></div>
+    </div>
+    <img class="aj-photo" src="/images/services/epiteszeti-tervezes.webp" alt="Modern családi ház medencével – Tóth Tamás építész terve" width="1600" height="900" loading="lazy">
+  </div>
+
+  <!-- ═════════ ŰRLAP ═════════ -->
+  <div class="aj-card" id="urlap">
+    <form id="aj-form" novalidate>
+      <div id="aj-formbody">
+        <h2>Meséljen a projektjéről</h2>
+        <div class="aj-prog" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        <p class="aj-stepno" id="aj-stepno">1. lépés a 3-ból · kb. 1 perc az egész</p>
+        <div class="aj-hp" aria-hidden="true"><label>Weboldal <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <fieldset class="aj-step on" data-step="1">
+          <span class="aj-q" id="q-tipus">Mit szeretne építeni?</span>
+          <div class="aj-chips" role="radiogroup" aria-labelledby="q-tipus">
+            <label><input type="radio" name="projekt_tipus" value="csaladi_haz"><span>Családi ház</span></label>
+            <label><input type="radio" name="projekt_tipus" value="tobb_lakas"><span>Társasház, többlakásos</span></label>
+            <label><input type="radio" name="projekt_tipus" value="ipari_epulet"><span>Csarnok, ipari épület</span></label>
+            <label><input type="radio" name="projekt_tipus" value="kereskedelmi_epulet"><span>Kereskedelmi épület</span></label>
+            <label><input type="radio" name="projekt_tipus" value="kozepulet"><span>Középület</span></label>
+            <label><input type="radio" name="projekt_tipus" value="egyeb"><span>Egyéb</span></label>
+          </div>
+          <span class="aj-q" id="q-allapot">Hol tart most?</span>
+          <div class="aj-chips" role="radiogroup" aria-labelledby="q-allapot">
+            <label><input type="radio" name="projekt_allapot" value="van telek, ajánlat"><span>Van telkem, tervezőt keresek</span></label>
+            <label><input type="radio" name="projekt_allapot" value="nincs telek"><span>Még nincs telkem</span></label>
+            <label><input type="radio" name="projekt_allapot" value="csak kiviiteli terv"><span>Van engedélyezési tervem, kiviteli terv kell</span></label>
+            <label><input type="radio" name="projekt_allapot" value="terv átdolgozás"><span>Meglévő tervet dolgoztatnék át</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="aj-step" data-step="2">
+          <label class="aj-q" for="f-hely">Hol épülne?</label>
+          <input class="aj-in" id="f-hely" name="helyszin" type="text" placeholder="pl. Dunakeszi vagy Budapest XI. kerület" autocomplete="address-level2">
+          <span class="aj-q" id="q-meret">Mekkora épületre gondol?</span>
+          <div class="aj-chips" role="radiogroup" aria-labelledby="q-meret">
+            <label><input type="radio" name="alapterulet" value="100 m² alatt"><span>100 m² alatt</span></label>
+            <label><input type="radio" name="alapterulet" value="100–150 m²"><span>100–150 m²</span></label>
+            <label><input type="radio" name="alapterulet" value="150–250 m²"><span>150–250 m²</span></label>
+            <label><input type="radio" name="alapterulet" value="250–500 m²"><span>250–500 m²</span></label>
+            <label><input type="radio" name="alapterulet" value="500 m² felett"><span>500 m² felett</span></label>
+            <label><input type="radio" name="alapterulet" value="Még nem tudom"><span>Még nem tudom</span></label>
+          </div>
+          <span class="aj-q" id="q-keret">Kivitelezési költségkeret <small>nem kötelező</small></span>
+          <div class="aj-chips" role="radiogroup" aria-labelledby="q-keret">
+            <label><input type="radio" name="kivitelezesi_keret" value="50–80 millió Ft"><span>50–80 M Ft</span></label>
+            <label><input type="radio" name="kivitelezesi_keret" value="80–120 millió Ft"><span>80–120 M Ft</span></label>
+            <label><input type="radio" name="kivitelezesi_keret" value="120–180 millió Ft"><span>120–180 M Ft</span></label>
+            <label><input type="radio" name="kivitelezesi_keret" value="180 millió Ft felett"><span>180 M Ft felett</span></label>
+            <label><input type="radio" name="kivitelezesi_keret" value="Még nem szeretném meghatározni"><span>Még nem tudom</span></label>
+          </div>
+          <label class="aj-q" for="f-leiras">Néhány mondat az elképzelésről <small>nem kötelező</small></label>
+          <textarea class="aj-in" id="f-leiras" name="leiras" placeholder="Stílus, szobaszám, különleges igény — ami eszébe jut."></textarea>
+        </fieldset>
+
+        <fieldset class="aj-step" data-step="3">
+          <label class="aj-q" for="f-nev">Név</label>
+          <input class="aj-in" id="f-nev" name="nev" type="text" placeholder="Teljes név" autocomplete="name">
+          <label class="aj-q" for="f-email">E-mail-cím</label>
+          <input class="aj-in" id="f-email" name="email" type="email" placeholder="nev@pelda.hu" autocomplete="email" inputmode="email">
+          <label class="aj-q" for="f-tel">Telefonszám</label>
+          <input class="aj-in" id="f-tel" name="telefon" type="tel" placeholder="+36 30 123 4567" autocomplete="tel" inputmode="tel">
+          <p class="aj-note">Az adatait kizárólag az ajánlatadáshoz használom. <a href="https://ajanlatkeres.tothtamasepitesz.hu/adatkezelesi-tajekoztato.html" target="_blank" rel="noopener">Adatkezelési tájékoztató</a></p>
+        </fieldset>
+
+        <p class="aj-err" id="aj-err" role="alert"></p>
+        <div class="aj-nav">
+          <button type="button" class="aj-back" id="aj-back" hidden>Vissza</button>
+          <button type="submit" class="btn" id="aj-next">Tovább</button>
+        </div>
+        <p class="aj-trust">Kötelezettség nélkül · minden megkeresésre személyesen válaszolok</p>
+      </div>
+
+      <div class="aj-done" id="aj-done" hidden>
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M7.5 12.5l3 3 6-6.5"/></svg>
+        <h2>Köszönöm a megkeresést!</h2>
+        <p>Hamarosan személyesen jelentkezem a megadott elérhetőségen.</p>
+        <p style="margin-top:18px"><a class="tlink" href="/munkak.html">Addig nézze meg a referenciákat</a></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="aj-sec" style="padding-top:8px">
+  <h2>Mi történik az ajánlatkérés után?</h2>
+  <div class="aj-steps3">
+    <div><b>1</b><h3>Átnézem a megkeresést</h3><p>A megadott adatok alapján megnézem a helyszínt és a feladatot, és személyesen visszajelzek.</p></div>
+    <div><b>2</b><h3>Egyeztetünk</h3><p>Telefonon vagy személyesen tisztázzuk az igényeket, a telek adottságait és a tervezés lépéseit.</p></div>
+    <div><b>3</b><h3>Írásos ajánlatot kap</h3><p>Fázisokra bontott tervezési ajánlatot küldök, amelyből pontosan látja, mit tartalmaz a díj.</p></div>
+  </div>
+</section>
+
+<section class="aj-sec">
+  <h2>Megvalósult és tervezett munkáim</h2>
+  <p class="sub">Családi házak, társasházak és ipari épületek Budapesten és Pest vármegyében.</p>
+  <div class="aj-refs">
+    <a href="/csaladi-haz-budapest-18-kerulet/"><img src="/images/projects/csaladi-haz-budapest-18-kerulet.webp" alt="Modern családi ház – Budapest, XVIII. kerület" loading="lazy"><span>Családi ház · Budapest XVIII.</span></a>
+    <a href="/csaladi-haz-dunakeszi-duna-sor/"><img src="/images/projects/csaladi-haz-dunakeszi-duna-sor.webp" alt="Családi ház – Dunakeszi, Duna sor" loading="lazy"><span>Családi ház · Dunakeszi</span></a>
+    <a href="/tarsashaz-veresegyhaz-1/"><img src="/images/projects/tarsashaz-veresegyhaz-1.webp" alt="Társasház – Veresegyház" loading="lazy"><span>Társasház · Veresegyház</span></a>
+    <a href="/logisztikai-kozpont-veresegyhaz-juko/"><img src="/images/projects/logisztikai-kozpont-veresegyhaz-juko.webp" alt="Logisztikai központ – Veresegyház" loading="lazy"><span>Logisztikai központ · Veresegyház</span></a>
+  </div>
+  <p style="margin-top:26px"><a class="tlink" href="/munkak.html">Összes referencia</a></p>
+</section>
+
+<section class="aj-sec">
+  <h2>Nézze meg, hogyan dolgozom</h2>
+  <p class="sub">Rövid videók az épülő és elkészült házaimról a TikTok-csatornámról.</p>
+  <div class="aj-vids">
+    <div class="aj-vid" data-id="7526146969115315478"><img src="/images/projects/csaladi-haz-mogyorod-2.webp" alt="" loading="lazy"><button type="button"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>Videó lejátszása</button></div>
+    <div class="aj-vid" data-id="7523907071255792918"><img src="/images/projects/csaladi-haz-csomor-2.webp" alt="" loading="lazy"><button type="button"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>Videó lejátszása</button></div>
+    <div class="aj-vid" data-id="7530302826757508374"><img src="/images/projects/csaladi-haz-budapest-2-kerulet.webp" alt="" loading="lazy"><button type="button"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>Videó lejátszása</button></div>
+  </div>
+  <p class="aj-vnote">A videó a lejátszás gombra kattintva a TikTokról töltődik be. <a href="https://www.tiktok.com/@tothtamasepitesz" target="_blank" rel="noopener">További videók a csatornán</a></p>
+  <p style="margin-top:30px"><a class="btn" href="#urlap">Ajánlatot kérek</a></p>
+</section>
+</main>
+
+<footer class="aj-foot"><div>
+  <span>© Tóth Tamás építész · MÉK: É 13-1211 · 2120 Dunakeszi, Fóti út 61.</span>
+  <span><a href="tel:+36203182159">+36 20 318 2159</a> · <a href="mailto:info@tothtamasepitesz.hu">info@tothtamasepitesz.hu</a> · <a href="https://ajanlatkeres.tothtamasepitesz.hu/adatkezelesi-tajekoztato.html">Adatkezelés</a></span>
+</div></footer>
+
+<div class="aj-cookie" id="aj-cookie" role="dialog" aria-label="Sütik és hirdetésmérés">
+  <b>Sütik és hirdetésmérés</b>
+  Az oldal a Google Ads hirdetések eredményességét sütikkel méri, és az ajánlatkérés elküldésekor az e-mail-címet visszafejthetetlen (hashelt) formában továbbítja a Google-nek. Ehhez az Ön hozzájárulása szükséges; elutasítás esetén az oldal és az űrlap ugyanúgy működik. Részletek: <a href="https://ajanlatkeres.tothtamasepitesz.hu/adatkezelesi-tajekoztato.html" target="_blank" rel="noopener">Adatkezelési tájékoztató</a>.
+  <div><button type="button" id="aj-c-no">Elutasítom</button><button type="button" class="ok" id="aj-c-ok">Elfogadom</button></div>
+</div>
+
+<script>
+(function () {
+  /* Az űrlap ugyanarra a Google Apps Script végpontra és ugyanazokkal a
+     mezőnevekkel küld, mint a korábbi ajánlatkérő — a CRM oldalán nincs teendő. */
+  var ENDPOINT = "https://script.google.com/macros/s/AKfycbwidJGtlDqgpNlFPPNfUU4tZBAfwZGFlNCHOF6ZX_r4l1F_04bm-Y8NiW_pgJHxCHIwxQ/exec";
+  var CONV = "AW-18348430237/_icBCIyYuosdEJ2nm61E";
+
+  var form = document.getElementById("aj-form"), err = document.getElementById("aj-err"),
+      next = document.getElementById("aj-next"), back = document.getElementById("aj-back"),
+      steps = [].slice.call(form.querySelectorAll(".aj-step")), bars = form.querySelectorAll(".aj-prog i"),
+      stepno = document.getElementById("aj-stepno"), cur = 0, sending = false;
+  var labels = ["1. lépés a 3-ból · kb. 1 perc az egész", "2. lépés a 3-ból · az épület", "3. lépés a 3-ból · hová válaszoljak?"];
+
+  function val(name) {
+    var el = form.elements[name];
+    if (!el) return "";
+    if (el.length && !el.tagName) { for (var i = 0; i < el.length; i++) if (el[i].checked) return el[i].value; return ""; }
+    return (el.value || "").trim();
+  }
+  function show(i) {
+    cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); });
+    for (var k = 0; k < bars.length; k++) bars[k].classList.toggle("on", k <= i);
+    stepno.textContent = labels[i];
+    back.hidden = i === 0;
+    next.textContent = i === steps.length - 1 ? "Ajánlatot kérek" : "Tovább";
+    err.textContent = "";
+    if (i > 0) { var f = steps[i].querySelector("input:not([type=radio]),textarea"); if (f && window.innerWidth > 960) f.focus(); }
+    if (window.innerWidth <= 960) document.getElementById("urlap").scrollIntoView({ block: "start" });
+  }
+  function check(i) {
+    if (i === 0) {
+      if (!val("projekt_tipus")) return "Kérem, válassza ki, mit szeretne építeni.";
+      if (!val("projekt_allapot")) return "Kérem, jelölje meg, hol tart most a projekt.";
+    } else if (i === 1) {
+      if (val("helyszin").length < 2) return "Kérem, adja meg a települést vagy kerületet.";
+      if (!val("alapterulet")) return "Kérem, válasszon méretet — a „Még nem tudom” is jó válasz.";
+    } else {
+      if (val("nev").length < 3) return "Kérem, adja meg a nevét.";
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val("email"))) return "Kérem, adjon meg érvényes e-mail-címet.";
+      if (val("telefon").replace(/\D/g, "").length < 8) return "Kérem, adja meg a telefonszámát, hogy vissza tudjam hívni.";
+    }
+    return "";
+  }
+  // az első lépésben a két választás után magától továbblép
+  steps[0].addEventListener("change", function () {
+    if (cur === 0 && val("projekt_tipus") && val("projekt_allapot")) setTimeout(function () { if (cur === 0) show(1); }, 220);
+  });
+  back.addEventListener("click", function () { if (cur > 0) show(cur - 1); });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var m = check(cur);
+    if (m) { err.textContent = m; return; }
+    if (cur < steps.length - 1) { show(cur + 1); return; }
+    if (sending) return;
+    if (val("website") !== "") return;               // honeypot
+    sending = true; next.disabled = true; next.textContent = "Küldés folyamatban…";
+
+    var fd = new URLSearchParams();
+    fd.append("projekt_tipus", val("projekt_tipus"));
+    fd.append("projekt_allapot", val("projekt_allapot"));
+    fd.append("kivitelezesi_keret", val("kivitelezesi_keret"));
+    fd.append("tervezesi_keret", "");
+    fd.append("leiras", val("leiras") || "(nem adott meg leírást)");
+    fd.append("alapterulet", val("alapterulet"));
+    fd.append("helyszin", val("helyszin"));
+    fd.append("nev", val("nev"));
+    fd.append("telefon", "'" + val("telefon"));
+    fd.append("email", val("email"));
+
+    fetch(ENDPOINT, { method: "POST", body: fd })
+      .then(function (res) { if (!res.ok) throw new Error("HTTP " + res.status); return res.text(); })
+      .then(function () {
+        try {
+          if (typeof gtag === "function") {
+            var email = val("email").toLowerCase();
+            if (email && window.ttConsent === "granted") gtag("set", "user_data", { email: email });
+            gtag("event", "conversion", { send_to: CONV });
+          }
+        } catch (g) { console.error(g); }
+        document.getElementById("aj-formbody").hidden = true;
+        document.getElementById("aj-done").hidden = false;
+        document.getElementById("urlap").scrollIntoView({ block: "center" });
+      })
+      .catch(function (x) {
+        console.error(x);
+        sending = false; next.disabled = false; next.textContent = "Ajánlatot kérek";
+        err.textContent = "A küldés nem sikerült. Kérem, próbálja újra, vagy hívjon: +36 20 318 2159.";
+      });
+  });
+
+  /* TikTok videók: csak kattintásra töltődnek be */
+  [].forEach.call(document.querySelectorAll(".aj-vid"), function (v) {
+    v.querySelector("button").addEventListener("click", function () {
+      v.innerHTML = '<iframe src="https://www.tiktok.com/embed/v2/' + v.getAttribute("data-id") +
+        '?autoplay=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="TikTok videó"></iframe>';
+    });
+  });
+
+  /* süti-sáv */
+  var bar = document.getElementById("aj-cookie"), stored = null;
+  try { stored = JSON.parse(localStorage.getItem("tt_consent") || "null"); } catch (e) {}
+  if (!stored || Date.now() - stored.t > 31536000000) bar.classList.add("on");
+  function decide(s) {
+    try { localStorage.setItem("tt_consent", JSON.stringify({ s: s, t: Date.now() })); } catch (e) {}
+    window.ttConsent = s;
+    gtag("consent", "update", { ad_storage: s, ad_user_data: s, ad_personalization: s, analytics_storage: s });
+    bar.classList.remove("on");
+  }
+  document.getElementById("aj-c-ok").addEventListener("click", function () { decide("granted"); });
+  document.getElementById("aj-c-no").addEventListener("click", function () { decide("denied"); });
+})();
+</script>
+</body>
+</html>
