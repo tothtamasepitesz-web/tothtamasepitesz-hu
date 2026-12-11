@@ -318,7 +318,7 @@ def page(a, related):
   "url": "https://tothtamasepitesz.hu/",
   "telephone": "+36203182159",
   "email": "info@tothtamasepitesz.hu",
-  "address": {{ "@type": "PostalAddress", "streetAddress": "Fóti út 61.", "addressLocality": "Dunakeszi", "postalCode": "2120", "addressCountry": "HU" }},
+  "address": {{ "@type": "PostalAddress", "addressLocality": "Dunakeszi", "addressCountry": "HU" }},
   "areaServed": ["Budapest", "Pest vármegye"],
   "founder": {{ "@type": "Person", "name": "Tóth Tamás", "jobTitle": "építész" }}
 }}
@@ -404,7 +404,7 @@ def page(a, related):
   </div>
   <div class="copy">
     <span>© <span id="yr">{d.year}</span> Tóth Tamás építész — Minden jog fenntartva</span>
-    <span>2120 Dunakeszi, Fóti út 61. · +36 (20) 318-2159 · MÉK: É 13-1211</span>
+    <span>+36 (20) 318-2159 · MÉK: É 13-1211</span>
   </div>
 </footer>
 
