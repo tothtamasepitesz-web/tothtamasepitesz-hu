@@ -392,6 +392,7 @@ def page(a, related):
       <a href="/blog.html">Blog</a>
       <a href="/gyik.html">GYIK</a>
       <a href="/kapcsolat.html">Kapcsolat</a>
+      <a href="/adatkezelesi-tajekoztato/">Adatkezelés</a>
     </div>
     <div>
       <h4>Közösségi média</h4>
@@ -408,7 +409,7 @@ def page(a, related):
 </footer>
 
 <script src="/js/site.js?v=10"></script>
-<script src="/js/analytics.js?v=1" defer></script>
+<script src="/js/analytics.js?v=2" defer></script>
 </body>
 </html>
 """

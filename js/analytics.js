@@ -31,6 +31,8 @@
     window.ttConsent = s;
     if (bar) { bar.parentNode.removeChild(bar); bar = null; }
     if (s === "granted") start();
+    else if (window.ttGA) gtag("consent", "update", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" });
+    if (location.hash === "#sutik" && history.replaceState) history.replaceState(null, "", location.pathname + location.search);
   }
   function show() {
     if (bar) return;
@@ -40,7 +42,7 @@
     bar.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;max-width:560px;margin:0 auto;background:#fff;color:#3a3a3a;border-radius:12px;box-shadow:0 12px 40px rgba(14,16,17,.22);padding:16px 18px;z-index:9999;font-size:14px;line-height:1.5";
     bar.innerHTML = '<b style="display:block;margin-bottom:6px;color:#0e1011">Sütik és látogatottságmérés</b>' +
       'Az oldal látogatottságát a Google Analytics sütikkel méri, hogy lássuk, mely tartalmak hasznosak. Ehhez az Ön hozzájárulása szükséges; elutasítás esetén az oldal ugyanúgy működik. Részletek: ' +
-      '<a href="https://ajanlatkeres.tothtamasepitesz.hu/adatkezelesi-tajekoztato.html" target="_blank" rel="noopener" style="color:#1f3a5f">Adatkezelési tájékoztató</a>.' +
+      '<a href="/adatkezelesi-tajekoztato/" style="color:#1f3a5f">Adatkezelési tájékoztató</a>.' +
       '<div style="display:flex;gap:10px;justify-content:flex-end;margin-top:12px">' +
       '<button type="button" data-c="denied" style="font:inherit;padding:9px 16px;border-radius:8px;cursor:pointer;border:1px solid #1f3a5f;background:#fff;color:#1f3a5f">Elutasítom</button>' +
       '<button type="button" data-c="granted" style="font:inherit;padding:9px 16px;border-radius:8px;cursor:pointer;border:1px solid #1f3a5f;background:#1f3a5f;color:#fff">Elfogadom</button></div>';
