@@ -21,7 +21,7 @@ Segítünk a **GINOP Plusz-1.4.3-24 KKV Technológia Plusz** és a **GINOP Plusz
 - a pályázati anyag összeállításában – ezt az irodánkkal kapcsolatban álló pályázatíró és koordináló iroda végzi,
 - valamint a beruházáshoz szükséges építési tervek elkészítésében – ez a mi feladatunk.
 
-A két iroda összehangoltan dolgozik, Önnek egy kapcsolattartóval kell egyeztetnie, így a beruházás műszaki tartalma és a benyújtandó dokumentáció egymásra épülhet.
+A két iroda összehangoltan dolgozik, így a beruházás műszaki tartalma és a benyújtandó dokumentáció egymásra épülhet.
 
 ## Miért érdemes a csarnoképítés terveit és a pályázatot együtt kezelni?
 
