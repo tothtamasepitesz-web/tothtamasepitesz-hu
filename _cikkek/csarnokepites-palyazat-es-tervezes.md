@@ -13,6 +13,13 @@ related: /engedelyezesi-terv-vs-kiviteli-terv-arkueloenbsegek/, /tervdokumentaci
 
 Egy **csarnoképítés** elindításához nem elég egy jó ötlet: össze kell hangolni a finanszírozást, a pályázati dokumentációt és az építési terveket. Tervezőirodánk mindebben támogatást nyújt: az építési terveket mi készítjük, a pályázati anyagot pedig az irodánkkal együttműködő pályázatíró és koordináló iroda. Így dolgozunk, legyen szó új csarnok építéséről, meglévő épület bővítéséről vagy korszerűsítéséről.
 
+<figure style="margin:8px 0 32px">
+<video controls muted playsinline preload="none" poster="/assets/video/csarnokepites-palyazat.webp" width="1920" height="1080" aria-label="Videó: csarnoképítés pályázattal – pályázat és tervek összehangolva" style="width:100%;height:auto;display:block;border-radius:8px">
+<source src="/assets/video/csarnokepites-palyazat.mp4" type="video/mp4">
+</video>
+<figcaption style="font-size:.9em;opacity:.7;margin-top:8px">Videó: csarnoképítés pályázattal, 30 másodpercben. Tájékoztató jellegű; a támogatás elnyerése nem garantálható.</figcaption>
+</figure>
+
 ## Miben segítünk?
 
 Segítünk a **GINOP Plusz-1.4.3-24 KKV Technológia Plusz** és a **GINOP Plusz-1.4.5-25 Nemzeti Bajnokok** programokhoz kapcsolódó

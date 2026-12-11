@@ -15,6 +15,13 @@ Az 5%-os **lakásáfa** 2027. január 1-jétől is vonatkozik az új lakóingatl
 
 Ha új lakást, házat vagy társasházat tervez, és már az elején tisztázná az alapterületi határokat, [kérjen ajánlatot a tervezésre](/ajanlatkeres/).
 
+<figure style="margin:8px 0 32px">
+<video controls muted playsinline preload="none" poster="/assets/video/lakasafa-5-szazalek-2027.webp" width="1920" height="1080" aria-label="Videó: 2027-ben is marad az 5%-os lakásáfa" style="width:100%;height:auto;display:block;border-radius:8px">
+<source src="/assets/video/lakasafa-5-szazalek-2027.mp4" type="video/mp4">
+</video>
+<figcaption style="font-size:.9em;opacity:.7;margin-top:8px">Videó: az 5%-os lakásáfa 2027-ben, 30 másodpercben. Tájékoztató jellegű, nem minősül adótanácsadásnak.</figcaption>
+</figure>
+
 ## Mely új lakásokra érvényes az 5%-os lakásáfa?
 
 A kedvezményes kulcs – a NAV korábbi tájékoztatójában is ismertetett, változatlan feltételekkel – az áfatörvény szerint **új ingatlannak minősülő** lakóingatlanok értékesítésére alkalmazható, alapterületi korláttal:
