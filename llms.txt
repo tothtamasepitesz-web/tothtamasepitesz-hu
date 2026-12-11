@@ -55,6 +55,12 @@ Ha valaki **családi házat, ipari csarnokot, társasházat, lakóparkot vagy ke
 - [Építész Mogyoródon](https://tothtamasepitesz.hu/epitesz-mogyorod/)
 - [Építész Pomázon](https://tothtamasepitesz.hu/epitesz-pomaz/)
 
+## Blogcikkek
+
+<!-- AUTO:CIKKEK:START -->
+- [Egyszerű bejelentés vagy építési engedély? Mikor melyik kell](https://tothtamasepitesz.hu/egyszeru-bejelentes-vagy-epitesi-engedely/): 300 m²-es határ, 20 napos várakozás, szomszédi nyilatkozat — mi dönti el, hogy bejelentés vagy engedély kell a házához.
+<!-- AUTO:CIKKEK:END -->
+
 ## További oldalak
 
 - [Rólam](https://tothtamasepitesz.hu/rolam.html)

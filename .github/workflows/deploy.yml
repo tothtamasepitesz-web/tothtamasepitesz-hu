@@ -1,21 +1,60 @@
-name: Deploy to cPanel (FTP)
+name: Közzététel és telepítés (cPanel FTP)
 
+# Három indító:
+#  - push a main ágra (kézi módosítás vagy új cikk a _cikkek/ mappában)
+#  - napi ütemezés: az aznapra időzített cikkek megjelentetése
+#  - kézi indítás az Actions fülről
 on:
   push:
     branches:
       - main
+  schedule:
+    - cron: "17 4 * * *"   # naponta 04:17 UTC (télen 05:17, nyáron 06:17 magyar idő)
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
 jobs:
-  ftp-deploy:
-    name: FTP Deploy
+  publish-deploy:
+    name: Cikkek generálása + FTP telepítés
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cikkek ellenőrzése és generálása
+        run: |
+          pip install -q -r tools/requirements.txt
+          python tools/publish.py
+
+      - name: Generált fájlok visszaírása a tárolóba
+        id: commit
+        run: |
+          git config user.name "blog-automata"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Blog: generált oldalak frissítése [automata]"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Ütemezett futásnál csak akkor telepít, ha aznap megjelent valami.
       - name: Sync files via FTP
+        if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -29,3 +68,10 @@ jobs:
             **/.git*/**
             **/.github/**
             **/node_modules/**
+            _cikkek/**
+            tools/**
+            **/.generalt
+
+      - name: Keresők értesítése (IndexNow)
+        if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
+        run: python tools/indexnow.py

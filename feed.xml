@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Tóth Tamás építész — Blog</title>
+  <link>https://tothtamasepitesz.hu/blog.html</link>
+  <description>Hasznos írások építkezőknek: árak, tervfázisok, engedélyezés, telekválasztás.</description>
+  <language>hu</language>
+  <atom:link href="https://tothtamasepitesz.hu/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Egyszerű bejelentés vagy építési engedély? Mikor melyik kell</title>
+    <link>https://tothtamasepitesz.hu/egyszeru-bejelentes-vagy-epitesi-engedely/</link>
+    <guid isPermaLink="true">https://tothtamasepitesz.hu/egyszeru-bejelentes-vagy-epitesi-engedely/</guid>
+    <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+    <description>Egyszerű bejelentés vagy építési engedély kell a házához? Mutatom a 300 m²-es határt, a határidőket és azt, mikor érdemes mégis engedélyt kérni.</description>
+  </item>
+</channel>
+</rss>

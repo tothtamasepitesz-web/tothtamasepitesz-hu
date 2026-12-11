@@ -400,3 +400,11 @@ section[id]{scroll-margin-top:90px}
 /* ── Fejléc logó ── */
 .brand img{height:56px;width:auto;display:block}
 @media(max-width:640px){.brand img{height:48px}}
+
+/* ── Generált blogcikkek (tools/publish.py) ── */
+.prose h2{color:var(--black-2);font-size:1.6rem;margin:46px 0 16px}
+.prose .arthero{width:100%;height:auto;border-radius:8px;margin:0 0 28px;display:block}
+.prose .toc{background:var(--panel);border-radius:8px;padding:22px 26px;margin:0 0 30px}
+.prose .toc p{font-weight:700;color:var(--black-2);margin-bottom:8px}
+.prose .toc ol{margin:0 0 0 20px}
+.prose .faq{margin-top:8px}
